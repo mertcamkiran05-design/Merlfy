@@ -1,6 +1,15 @@
 # Merlfy — Durum & Devam Notları
 
-_Son güncelleme: 2026-10-12 (8. oturum) · **ARTIK İKİ AYRI MERLFY VAR** — aşağıya bak_
+_Son güncelleme: 2026-12-04 (yeni PC) · **ARTIK İKİ AYRI MERLFY VAR** — aşağıya bak_
+
+> ## ✅ 2026-12-04 — Yeni PC'de durum kontrolü, parola kurtarma sürümü CANLIDA
+> 2026-10-19'da kullanıcı `web` klasörünü merlfy/deploys'a Netlify Drop ile yükledi. 2026-12-04 kontrolü:
+> canlı `index.html` / `sw.js` / `manifest.webmanifest` = yerel `web/` (md5 birebir), site HTTP 200.
+> Yeni PC'de (Node 24.20, Playwright 1.47.2 kurulu) testler: `npm run unit` PASS, `npm run live` 18/18 (canlı),
+> `feature_test.js` 22/22 (yerel), `npm run recovery` 15/15 (yerel). Hiç FAIL yok.
+> **Tek açık konu:** kullanıcı canlıda kendi Google hesabını Ayarlar → Hesap kurtarma'dan bağlayıp
+> "Parolamı unuttum"u bir kez denemeli (gerçek Google penceresi otomatik test edilemez).
+> Bu PC'de `gh` girişi yok → push için önce `gh auth login`.
 
 > ## ✅ 2026-10-12, 8. oturum — 7. oturumun sürümü CANLIDA, doğrulandı
 > Kullanıcı `web` klasörünü Netlify Drop ile yükledi (canlı `index.html` = yerel `web/index.html`, md5 birebir).
